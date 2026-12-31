@@ -22,4 +22,8 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Taeil-Nam/LeetCode/tree/main/0001-two-sum/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/Taeil-Nam/LeetCode/tree/main/0560-subarray-sum-equals-k/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Taeil-Nam/LeetCode/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
